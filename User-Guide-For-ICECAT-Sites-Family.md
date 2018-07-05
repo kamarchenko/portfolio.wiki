@@ -1,0 +1,3 @@
+Tools used: Google Docs, Lightshot.
+
+This technical writing project involved to create userguide manual for ICECAT sites family. Icecat.biz was taken as a sample. I made a research and base on it created a document on Google Docs, so it can be shared and converted to different types of documents (e.g. *.pdf or *.docx). I used Lightshot to create images with arrow pointers which can help users to recognize site features and provided a description of how it can be used.  
