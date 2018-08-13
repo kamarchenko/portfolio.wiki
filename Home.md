@@ -1,6 +1,6 @@
 # Welcome To The Kateryna Marchenko's Portfolio!
 
-I have been creating different documentation for 3 years. I have an experience with developing online guidelines and printed documents. Creating knowledge bases on wiki pages. 
+I have been creating different documentation since 2015. I have an experience with developing online guidelines and printed documents. Creating knowledge bases on wiki pages. 
 
 ## Portfolio Sample List
 
